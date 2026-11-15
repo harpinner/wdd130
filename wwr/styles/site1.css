@@ -1,0 +1,89 @@
+@font-face {
+    font-family: 'Algerian';
+    src: url('Algerian.woff2') format('woff2'),
+        url('Algerian.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bodoni MT Poster Compressed';
+    src: url('BodoniMTPosterCompressed.woff2') format('woff2'),
+        url('BodoniMTPosterCompressed.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+body{
+    background-color: lightblue;
+    width: 100%;
+    display: grid;
+    grid: "header header header" auto
+           "nav main main" 1fr
+           "footer footer footer" auto / 1fr 2fr 1fr;
+    gap: 8px;
+}
+
+
+header{
+    grid-area: header;
+    background-color: blue;
+    font-family: "Algerian", serif;
+    
+}
+
+header h1{
+    text-align: center;
+    color: white;
+    font-family: "Algerian", serif;
+}
+
+nav{
+    grid-area: nav;
+    background-color: white;
+}
+
+nav ul{
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    
+}
+
+nav li{
+    list-style-type: none;
+    background-color: blue;
+    padding: 6px;
+    margin: 5px;
+    width: 50%;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    font-family: "Bodoni MT Poster Compressed", serif;
+
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+main{
+    grid-area: main;
+    background-color: white;
+}
+footer{
+    grid-area: footer;
+    background-color: blue;
+}
+
+footer h2{
+    text-align: center;
+    color: white;
+    font-family: "Bodoni MT Poster Compressed", serif;
+}

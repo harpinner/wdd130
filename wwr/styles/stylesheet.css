@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Algerian';
+    src: url('Algerian.woff2') format('woff2'),
+        url('Algerian.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Bodoni MT Poster Compressed';
+    src: url('BodoniMTPosterCompressed.woff2') format('woff2'),
+        url('BodoniMTPosterCompressed.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+       <table>
+          <thead>
+            <tr>
+              <th>Speaker</th>
+              <th>Title</th>
+              <th>Location</th>
+              <th>Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Elder Kim B. Clark</td>
+              <td>In the Hands of the Lord</td>
+              <td>BYU-Idaho Center</td>
+              <td>2025</td>
+            </tr>
+            <tr>
+              <td>Elder David A. Bednar</td>
+              <td>"That Ye May Believe"—Part 2</td>
+              <td>BYU-Idaho Center</td>
+              <td>2022</td>
+            </tr>
+            <tr>
+              <td>Shawn Jensen</td>
+              <td>Jesus Christ, Our Great Deliverer</td>
+              <td>BYU-Idaho Center</td>
+              <td>2018</td>
+            </tr>
+          </tbody>
+    </table>
+
+
+   <form action="">
+      <h3>Add a Devotional</h3>
+
+      <label for="speaker">Speaker:</label>
+      <input type="text" name="speaker" id="speaker" required>
+
+      <label for="title">Title:</label>
+      <input type="text" name="title" id="title" required>
+
+      <label for="location">Location:</label>
+      <input type="text" name="location" id="location" required>
+
+      <label for="year">Year:</label>
+      <input type="number" name="year" id="year" min="1900" max="2099" step="1" value="2016" required>
+
+      <button type="submit">Enter New Devotional</button>
+    </form>
+      </div>
+    </main>
+  </div>
+  <script>
+      const form = document.querySelector("form");
+  const tbody = document.querySelector("tbody");
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const row = tbody.insertRow();
+    ["speaker", "title", "location", "year"].forEach((field) => {
+      row.insertCell().textContent = form.elements[field].value;
+    });
+
+    form.reset();
+  });
+  </script>
+</body>
+</html>
